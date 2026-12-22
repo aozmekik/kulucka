@@ -11,7 +11,7 @@
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#480c0a">
 <meta name="site-kind" content="software">
 <meta name="page-type" content="software">
 <link rel="preload" href="fonts/instrument-sans-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -22,10 +22,10 @@
 <link rel="stylesheet" href="assets/icons/icon.css">
 <style>
 :root {
-  --p-bg: #ffffff; --p-surface: #f4f4f4; --p-ink: #141414; --p-muted: #575757;
-  --p-accent: #c0191f; --p-accent-ink: #ffffff; --p-action: #c0191f; --p-action-ink: #ffffff;
-  --p-inv-bg: #141414; --p-inv-surface: #222222; --p-inv-ink: #ffffff; --p-inv-muted: #a3a3a3;
-  --p-inv-accent: #ffffff; --p-inv-accent-ink: #141414; --p-inv-action: #ffffff; --p-inv-action-ink: #141414;
+  --p-bg: #ffffff; --p-surface: #f3f3f1; --p-ink: #1f1c19; --p-muted: #5f574f;
+  --p-accent: #7a1f1a; --p-accent-ink: #ffffff; --p-action: #7a1f1a; --p-action-ink: #ffffff;
+  --p-inv-bg: #161311; --p-inv-surface: #2a2420; --p-inv-ink: #ffffff; --p-inv-muted: #aba29a;
+  --p-inv-accent: #ffffff; --p-inv-accent-ink: #161311; --p-inv-action: #ffffff; --p-inv-action-ink: #161311;
   --font-display: "Instrument Sans", system-ui, sans-serif;
   --font-text: "Instrument Sans", system-ui, sans-serif;
   --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
@@ -40,11 +40,20 @@
 <link rel="stylesheet" href="site.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 </head>
-<body class="alt" data-rozet="2">
+<body class="alt">
 <header class="nav">
+  <a class="skip-link" href="#top">İçeriğe geç</a>
+    <div class="kserit">
+    <div class="wrap kserit__ic">
+      <a class="kserit__ad" href="https://antisiyonizmkongresi.org/" target="_blank" rel="noopener"><svg class="kserit__yildiz" viewBox="-103 -103 206 206" aria-hidden="true" focusable="false"><path d="M100 0L0 100L-100 0L-0 -100ZM70.71 70.71L-70.71 70.71L-70.71 -70.71L70.71 -70.71Z" stroke-width="5"/><path d="M76.42 0L54.04 22.38L54.04 54.04L22.38 54.04L0 76.42L-22.38 54.04L-54.04 54.04L-54.04 22.38L-76.42 0L-54.04 -22.38L-54.04 -54.04L-22.38 -54.04L-0 -76.42L22.38 -54.04L54.04 -54.04L54.04 -22.38Z" stroke-width="4"/></svg><img src="assets/grafik/kongre-yazi-beyaz.svg" alt="Anti-Siyonizm Kongresi" width="314" height="18"><span class="sr-only"> sitesi, yeni sekmede açılır</span></a>
+      <ul class="kserit__baglar">
+        <li><a href="https://antisiyonizmkongresi.org/kongre-karar-sonuc-bildirgesi" target="_blank" rel="noopener">Karar Bildirgesi</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/cephe-toplantilari" target="_blank" rel="noopener">Cephe Toplantıları</a></li>
+      </ul>
+    </div>
+  </div>
   <div class="wrap nav__bar">
-    <a class="skip-link" href="#top">İçeriğe geç</a>
-    <a class="nav__logo" href="index.html"><span class="mark" data-mark="arc" aria-hidden="true"></span>Kuluçka</a>
+    <a class="nav__logo" href="index.html"><span class="mark" data-mark="elif" aria-hidden="true"></span>Kuluçka</a>
     <nav class="nav__links" aria-label="Ana menü">
       <div class="nav__item"><a class="nav__link" href="projeler.html" data-yer="projeler">Projeler</a></div>
       <div class="nav__item"><a class="nav__link" href="kulucka.html" data-yer="kulucka" aria-current="page">Kuluçka</a></div>
@@ -54,7 +63,7 @@
           <div class="wrap grid">
             <div class="menu-col span-4">
               <p class="t-label">Yaklaşan</p>
-              <a href="hackathon.html">Hackathon: teknoloji başkaldırısı<span>Sakarya. Tarihi belirlenecek.</span></a>
+              <a href="hackathon.html">Anti-Siyonizm Hackathonu<span>Sosyal bilimleri de kapsayan, iki günlük proje yarışması. Sakarya, tarihi belirlenecek.</span></a>
             </div>
             <div class="menu-col span-4">
               <p class="t-label">Hepsi</p>
@@ -66,7 +75,7 @@
       <div class="nav__item"><a class="nav__link" href="katil.html" data-yer="katil">Katıl</a></div>
       <div class="nav__item"><a class="nav__link" href="guncellemeler.html" data-yer="guncellemeler">Güncellemeler</a></div>
       <div class="nav__item"><a class="nav__link" href="hakkimizda.html" data-yer="hakkimizda">Hakkımızda</a></div>
-      <div class="nav__item"><a class="nav__link nav__link--dis" href="https://antisiyonizmkongresi.org/" target="_blank" rel="noopener">Kongre<svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M3 9l6-6M4.2 3H9v4.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only"> (yeni sekmede açılır)</span></a></div>
+      <div class="nav__item"><a class="nav__link" href="index.html#kongre">Kongre</a></div>
     </nav>
     <div class="nav__actions">
       <a class="btn btn--primary" href="kulucka.html#basvur">Proje başvur</a>
@@ -93,7 +102,8 @@
 <section id="cerceve" aria-labelledby="cerceve-h">
   <div class="wrap"><div class="cerceve">
     <div><h2 id="cerceve-h">Çerçeve</h2>
-    <blockquote class="cerceve__soz">Gazze'yi merkeze almak, mutlak özgürlük ve hürriyet arayışıdır.</blockquote></div>
+    <blockquote class="cerceve__soz">Gazze'yi merkeze almak, mutlak özgürlük ve hürriyet arayışıdır.</blockquote>
+    <img class="salon" src="assets/grafik/kongre-salon.svg" alt="Kongre salonunun planı: sekiz çalışma grubu için sekiz dilim koltuk, hepsinin baktığı yerde kuluçkanın kırmızı yıldızı" width="204" height="114" loading="lazy" decoding="async"></div>
     <div class="cerceve__metin">
       <p>Tıkanmış meseleleri yeniden aynı yöntemlerle ele almakla yeni çözümler beklenemez. Meseleyi tıkayan şey biraz da budur. Bazı iyi fikirler; yeni yöntemlerin eski meselelere uygulandığı, farklı bağlamlarda olan iki ayrık fikrin bir araya getirilmesiyle gerçekleşmiştir çoğu zaman.</p>
       <p>Modernizmin, şovenizmin ve hassaten Siyonizmin bugünkü varlığı; hayatın mübadele alanını tahakküm eder. Ona direnç göstermek tam da bu yüzden bu asırda, yazılım, teknoloji ve medya gibi başat alanlarda başlamıştır. Bunun ilk dışavurumları, BDS hareketleri gibi katılımsal red anlamına gelen “pasif” boykot direnişlerinde başlamıştı. Fakat bu araçları ikame etme girişimleri ve anti-siyonist alternatifler oluşturma çalışmaları ancak 7 Ekim'den sonra baş göstermeye başladı.</p>
@@ -107,13 +117,13 @@
   <figure class="asi asi--orta asi--igne asi--k1" style="--r: -6deg; --w: 150px"><img src="assets/img/asi/kazvini-daire.webp" srcset="assets/img/asi/kazvini-daire-k.webp 260w, assets/img/asi/kazvini-daire.webp 520w" sizes="150px" alt="Kazvînî'nin dünya haritası: ışınlı bir çember içinde denizler ve ülkeler" width="520" height="520" loading="lazy" decoding="async"><figcaption class="sr-only">Kazvînî, Acâibü'l-Mahlûkât dünya haritası</figcaption></figure>
   <div class="wrap">
     <div class="section-head"><h2 id="destek-h">Kuluçkanın verdiği destek</h2><p>Altı destek, her projeye aynı şekilde verilir.</p></div>
-    <ol class="kurallar kurallar--uc">
-      <li><span class="kurallar__no" aria-hidden="true"></span><h3>Mentorluk</h3><p>Alanını bilen bir mentorla düzenli görüşürsün; tıkandığın yerde ona yazarsın.</p></li>
-      <li><span class="kurallar__no" aria-hidden="true"></span><h3>Gönüllü ağı</h3><p>Projene geliştirici, tasarımcı, araştırmacı ve çevirmen bulunur.</p></li>
-      <li><span class="kurallar__no" aria-hidden="true"></span><h3>Sorunun sahibi</h3><p>İhtiyacı yazan çalışma grubu, projeyi baştan sona ekiple birlikte sınar.</p></li>
-      <li><span class="kurallar__no" aria-hidden="true"></span><h3>Görünürlük</h3><p>Projen, proje dizininde kendi kartı ve bağlantılarıyla yer alır.</p></li>
-      <li><span class="kurallar__no" aria-hidden="true"></span><h3>Başvuru takibi</h3><p>Başvurunun hangi adımda olduğunu ve kararın gerekçesini görürsün.</p></li>
-      <li><span class="kurallar__no" aria-hidden="true"></span><h3>Hackathon</h3><p>Takımlar hackathonda kurulur; devam etmek isteyenler kuluçkaya geçer.</p></li>
+    <ol class="kurallar kurallar--uc kurallar--cizimli">
+      <li><svg class="lk" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><circle class="lv-i" cx="0" cy="0" r="37"/><path class="lv-c" d="M22 0L15.56 6.44L15.56 15.56L6.44 15.56L0 22L-6.44 15.56L-15.56 15.56L-15.56 6.44L-22 0L-15.56 -6.44L-15.56 -15.56L-6.44 -15.56L-0 -22L6.44 -15.56L15.56 -15.56L15.56 -6.44Z"/><path class="lv-c" d="M0 0L18.38 -18.38"/><circle class="lv-n" cx="0" cy="0" r="2.4"/><path class="lv-z" d="M13 0L9.19 3.81L9.19 9.19L3.81 9.19L0 13L-3.81 9.19L-9.19 9.19L-9.19 3.81L-13 0L-9.19 -3.81L-9.19 -9.19L-3.81 -9.19L-0 -13L3.81 -9.19L9.19 -9.19L9.19 -3.81Z" transform="translate(26.16 -26.16)"/><g transform="translate(26.16 -26.16)"><path class="lv-k" d="M10.5 0L7.42 3.08L7.42 7.42L3.08 7.42L0 10.5L-3.08 7.42L-7.42 7.42L-7.42 3.08L-10.5 0L-7.42 -3.08L-7.42 -7.42L-3.08 -7.42L-0 -10.5L3.08 -7.42L7.42 -7.42L7.42 -3.08Z"/></g></svg><h3>Mentorluk</h3><p>Alanını bilen bir mentorla düzenli görüşürsün; tıkandığın yerde ona yazarsın.</p></li>
+      <li><svg class="lk" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><circle class="lv-i" cx="0" cy="0" r="37"/><path class="lv-c" d="M34.18 14.16L-34.18 14.16M14.16 34.18L-34.18 -14.16M-14.16 34.18L-14.16 -34.18M-34.18 14.16L14.16 -34.18M-34.18 -14.16L34.18 -14.16M-14.16 -34.18L34.18 14.16M14.16 -34.18L14.16 34.18M34.18 -14.16L-14.16 34.18"/><circle class="lv-y" cx="34.18" cy="14.16" r="4.6"/><circle class="lv-y" cx="14.16" cy="34.18" r="4.6"/><circle class="lv-y" cx="-14.16" cy="34.18" r="4.6"/><circle class="lv-y" cx="-34.18" cy="14.16" r="4.6"/><circle class="lv-y" cx="-34.18" cy="-14.16" r="4.6"/><circle class="lv-y" cx="-14.16" cy="-34.18" r="4.6"/><circle class="lv-k" cx="14.16" cy="-34.18" r="4.6"/><circle class="lv-y" cx="34.18" cy="-14.16" r="4.6"/></svg><h3>Gönüllü ağı</h3><p>Projene geliştirici, tasarımcı, araştırmacı ve çevirmen bulunur.</p></li>
+      <li><svg class="lk" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><path class="lv-kongre" d="M42 0L0 42L-42 0L-0 -42ZM29.7 29.7L-29.7 29.7L-29.7 -29.7L29.7 -29.7Z" stroke-width="2.6"/><path class="lv-kongre" d="M32.1 0L22.7 9.4L22.7 22.7L9.4 22.7L0 32.1L-9.4 22.7L-22.7 22.7L-22.7 9.4L-32.1 0L-22.7 -9.4L-22.7 -22.7L-9.4 -22.7L-0 -32.1L9.4 -22.7L22.7 -22.7L22.7 -9.4Z" stroke-width="1.7"/><path class="lv-k" d="M12 0L8.49 3.51L8.49 8.49L3.51 8.49L0 12L-3.51 8.49L-8.49 8.49L-8.49 3.51L-12 0L-8.49 -3.51L-8.49 -8.49L-3.51 -8.49L-0 -12L3.51 -8.49L8.49 -8.49L8.49 -3.51Z"/></svg><h3>Sorunun sahibi</h3><p>İhtiyacı yazan çalışma grubu, projeyi baştan sona ekiple birlikte sınar.</p></li>
+      <li><svg class="lk" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><path class="lv-c" d="M20 0L41 0M14.14 14.14L28.99 28.99M0 20L0 41M-14.14 14.14L-28.99 28.99M-20 0L-41 0M-14.14 -14.14L-28.99 -28.99M-0 -20L-0 -41M14.14 -14.14L28.99 -28.99"/><path class="lv-c" d="M18.48 7.65L28.64 11.86M7.65 18.48L11.86 28.64M-7.65 18.48L-11.86 28.64M-18.48 7.65L-28.64 11.86M-18.48 -7.65L-28.64 -11.86M-7.65 -18.48L-11.86 -28.64M7.65 -18.48L11.86 -28.64M18.48 -7.65L28.64 -11.86"/><circle class="lv-i" cx="0" cy="0" r="45"/><path class="lv-k" d="M13 0L9.19 3.81L9.19 9.19L3.81 9.19L0 13L-3.81 9.19L-9.19 9.19L-9.19 3.81L-13 0L-9.19 -3.81L-9.19 -9.19L-3.81 -9.19L-0 -13L3.81 -9.19L9.19 -9.19L9.19 -3.81Z"/></svg><h3>Görünürlük</h3><p>Projen, proje dizininde kendi kartı ve bağlantılarıyla yer alır.</p></li>
+      <li><svg class="lk" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><path class="lv-c" d="M-38 27L-13 27L-13 0L12 0L12 -27L38 -27"/><path class="lv-i" d="M-45 27L45 27M-45 0L45 0M-45 -27L45 -27"/><circle class="lv-n" cx="-38" cy="27" r="4.6"/><circle class="lv-n" cx="-13" cy="0" r="4.6"/><g transform="translate(12 -27)"><path class="lv-z" d="M12 0L8.49 3.51L8.49 8.49L3.51 8.49L0 12L-3.51 8.49L-8.49 8.49L-8.49 3.51L-12 0L-8.49 -3.51L-8.49 -8.49L-3.51 -8.49L-0 -12L3.51 -8.49L8.49 -8.49L8.49 -3.51Z"/><path class="lv-k" d="M9.5 0L6.72 2.78L6.72 6.72L2.78 6.72L0 9.5L-2.78 6.72L-6.72 6.72L-6.72 2.78L-9.5 0L-6.72 -2.78L-6.72 -6.72L-2.78 -6.72L-0 -9.5L2.78 -6.72L6.72 -6.72L6.72 -2.78Z"/></g><circle class="lv-y" cx="38" cy="-27" r="4.6"/></svg><h3>Başvuru takibi</h3><p>Başvurunun hangi adımda olduğunu ve kararın gerekçesini görürsün.</p></li>
+      <li><svg class="lk" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><circle class="lv-c" cx="-14" cy="0" r="28"/><circle class="lv-c" cx="14" cy="0" r="28"/><path class="lv-i" d="M-46 0L46 0"/><path class="lv-z" d="M13 0L9.19 3.81L9.19 9.19L3.81 9.19L0 13L-3.81 9.19L-9.19 9.19L-9.19 3.81L-13 0L-9.19 -3.81L-9.19 -9.19L-3.81 -9.19L-0 -13L3.81 -9.19L9.19 -9.19L9.19 -3.81Z"/><path class="lv-k" d="M10.5 0L7.42 3.08L7.42 7.42L3.08 7.42L0 10.5L-3.08 7.42L-7.42 7.42L-7.42 3.08L-10.5 0L-7.42 -3.08L-7.42 -7.42L-3.08 -7.42L-0 -10.5L3.08 -7.42L7.42 -7.42L7.42 -3.08Z"/></svg><h3>Hackathon</h3><p>Takımlar hackathonda kurulur; devam etmek isteyenler kuluçkaya geçer.</p></li>
     </ol>
   </div>
 </section>
@@ -164,11 +174,11 @@
   <figure class="asi asi--sag asi--kagit asi--k2" style="--r: 4deg; --w: 200px"><img src="assets/img/asi/idrisi-kiyi.webp" srcset="assets/img/asi/idrisi-kiyi-k.webp 260w, assets/img/asi/idrisi-kiyi.webp 520w" sizes="200px" alt="İdrîsî haritasından ayrıntı: kıyı, sıradağlar ve şehir noktaları" width="520" height="356" loading="lazy" decoding="async"><figcaption class="sr-only">İdrîsî, Nüzhetü'l-Müştâk, 1553 nüshası</figcaption></figure>
   <div class="wrap">
     <div class="section-head"><h2 id="surec-h">Başvuru dört adımda sonuçlanır</h2><p>Her başvuru okunur ve yanıtsız kalmaz.</p></div>
-    <ol class="adimlar">
-      <li><span class="adimlar__ne">Altı alan</span><h3>Başvur</h3><p>Formu doldurursun: fikrin, ekibin ve ihtiyacın.</p></li>
-      <li><span class="adimlar__ne">Okuma</span><h3>İnceleme</h3><p>Başvurun ilgili çalışma grubu ve bir mentor tarafından okunur.</p></li>
-      <li><span class="adimlar__ne">Yarım saat</span><h3>Görüşme</h3><p>Sorunu ve yaklaşımını konuşuruz. Sunum hazırlaman gerekmez.</p></li>
-      <li><span class="adimlar__ne">Gerekçeli</span><h3>Karar</h3><p>Karar gerekçesiyle gelir; kabul edilirsen mentorun atanır.</p></li>
+    <ol class="adimlar adimlar--cizimli">
+      <li><svg class="lk lk--adim" viewBox="-29 -52 58 81" aria-hidden="true" focusable="false"><path class="lv-zc" d="M-27 0A27 27 0 0 0 27 0A54 54 0 0 0 11.18 -38.18A15.82 15.82 0 0 0 -11.18 -38.18A54 54 0 0 0 -27 0Z"/><circle class="lv-i" cx="0" cy="0" r="27"/><path class="lv-k" d="M0 -5L5 0L0 5L-5 0Z"/></svg><span class="adimlar__ne">Altı alan</span><h3>Başvur</h3><p>Formu doldurursun: fikrin, ekibin ve ihtiyacın.</p></li>
+      <li><svg class="lk lk--adim" viewBox="-29 -52 58 81" aria-hidden="true" focusable="false"><path class="lv-zc" d="M-27 0A27 27 0 0 0 27 0A54 54 0 0 0 11.18 -38.18A15.82 15.82 0 0 0 -11.18 -38.18A54 54 0 0 0 -27 0Z"/><circle class="lv-i" cx="0" cy="0" r="27"/><circle class="lv-i" cx="0" cy="0" r="17"/><path class="lv-c" d="M9 0L17 0M6.36 6.36L12.02 12.02M0 9L0 17M-6.36 6.36L-12.02 12.02M-9 0L-17 0M-6.36 -6.36L-12.02 -12.02M-0 -9L-0 -17M6.36 -6.36L12.02 -12.02"/><path class="lv-k" d="M0 -5L5 0L0 5L-5 0Z"/></svg><span class="adimlar__ne">Okuma</span><h3>İnceleme</h3><p>Başvurun ilgili çalışma grubu ve bir mentor tarafından okunur.</p></li>
+      <li><svg class="lk lk--adim" viewBox="-29 -52 58 81" aria-hidden="true" focusable="false"><path class="lv-zc" d="M-27 0A27 27 0 0 0 27 0A54 54 0 0 0 11.18 -38.18A15.82 15.82 0 0 0 -11.18 -38.18A54 54 0 0 0 -27 0Z"/><circle class="lv-i" cx="0" cy="0" r="27"/><path class="lv-kk" d="M19 0L13.44 5.56L13.44 13.44L5.56 13.44L0 19L-5.56 13.44L-13.44 13.44L-13.44 5.56L-19 0L-13.44 -5.56L-13.44 -13.44L-5.56 -13.44L-0 -19L5.56 -13.44L13.44 -13.44L13.44 -5.56Z"/><path class="lv-k" d="M0 -5L5 0L0 5L-5 0Z"/></svg><span class="adimlar__ne">Yarım saat</span><h3>Görüşme</h3><p>Sorunu ve yaklaşımını konuşuruz. Sunum hazırlaman gerekmez.</p></li>
+      <li><svg class="lk lk--adim" viewBox="-29 -52 58 81" aria-hidden="true" focusable="false"><path class="lv-z" d="M-27 0A27 27 0 0 0 27 0A54 54 0 0 0 11.18 -38.18A15.82 15.82 0 0 0 -11.18 -38.18A54 54 0 0 0 -27 0Z"/><circle class="lv-i" cx="0" cy="0" r="27"/><path class="lv-c" d="M-11.18 -38.18A54 54 0 0 0 -27 0A27 27 0 0 0 27 0A54 54 0 0 0 11.18 -38.18"/><g transform="translate(0 -33.18)"><g transform="translate(0 0)"><path class="lv-k" d="M17 0L12.02 4.98L12.02 12.02L4.98 12.02L0 17L-4.98 12.02L-12.02 12.02L-12.02 4.98L-17 0L-12.02 -4.98L-12.02 -12.02L-4.98 -12.02L-0 -17L4.98 -12.02L12.02 -12.02L12.02 -4.98Z"/><path class="lv-b" transform="translate(-0.38 0.32) scale(0.1082)" d="M-2.97 -83.69Q5.96 -94.35 8.64 -78.73L19.35 -18.23Q32.73 63.08 13.1 84.16Q8.64 88.62 4.62 87.88Q0.16 87.13 0.6 75.98Q1.05 66.55 -2.97 44.86Q-6.98 23.17 -15.02 -10.3L-24.39 -51.46Q-25.73 -56.66 -21.71 -61.62Z"/></g></g></svg><span class="adimlar__ne">Gerekçeli</span><h3>Karar</h3><p>Karar gerekçesiyle gelir; kabul edilirsen mentorun atanır.</p></li>
     </ol>
   </div>
 </section>
@@ -230,7 +240,7 @@
         <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
-          <a class="nav__logo" href="index.html"><span class="mark" data-mark="arc" aria-hidden="true"></span>Kuluçka</a>
+          <a class="nav__logo" href="index.html"><span class="mark" data-mark="elif" aria-hidden="true"></span>Kuluçka</a>
           <p class="footer__lede">Anti-Siyonizm Kongresi'nin Ar‑Ge kuluçkası.</p>
           <form class="form bulten" id="bulten" action="mailto:antisiyonizmkongresi@gmail.com?subject=B%C3%BClten%20aboneli%C4%9Fi" method="post" enctype="text/plain" data-endpoint="" data-sent="Bülten aboneliğin bize ulaştı." novalidate>
             <div class="field"><label for="b-eposta">Bülten için e-posta</label>
@@ -277,7 +287,22 @@
       </div>
     </div>
       </div>
-</footer>
+    <div class="kapanis">
+    <div class="wrap">
+      <a class="kapanis__ad" href="https://antisiyonizmkongresi.org/" target="_blank" rel="noopener"><svg class="kapanis__yildiz" viewBox="-101 -101 202 202" aria-hidden="true" focusable="false"><path class="dis" d="M100 0L0 100L-100 0L-0 -100ZM70.71 70.71L-70.71 70.71L-70.71 -70.71L70.71 -70.71Z"/><path class="ince" d="M76.42 0L54.04 22.38L54.04 54.04L22.38 54.04L0 76.42L-22.38 54.04L-54.04 54.04L-54.04 22.38L-76.42 0L-54.04 -22.38L-54.04 -54.04L-22.38 -54.04L-0 -76.42L22.38 -54.04L54.04 -54.04L54.04 -22.38Z"/><path class="oz" d="M15 0L10.61 4.39L10.61 10.61L4.39 10.61L0 15L-4.39 10.61L-10.61 10.61L-10.61 4.39L-15 0L-10.61 -4.39L-10.61 -10.61L-4.39 -10.61L-0 -15L4.39 -10.61L10.61 -10.61L10.61 -4.39Z"/></svg><img src="assets/grafik/kongre-yazi-beyaz.svg" alt="Anti-Siyonizm Kongresi" width="860" height="49" loading="lazy" decoding="async"><span class="sr-only"> sitesi, yeni sekmede açılır</span></a>
+      <div class="kapanis__alt">
+        <a class="kapanis__kulucka" href="index.html"><span class="mark" data-mark="elif" aria-hidden="true"></span>Kuluçka</a>
+        <ul class="kapanis__baglar">
+        <li><a href="https://antisiyonizmkongresi.org/biz-kimiz" target="_blank" rel="noopener">Biz kimiz</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/kongre-karar-sonuc-bildirgesi" target="_blank" rel="noopener">Karar Bildirgesi</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/cephe-toplantilari" target="_blank" rel="noopener">Cephe Toplantıları</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/tebligler" target="_blank" rel="noopener">Tebliğler</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/bulten" target="_blank" rel="noopener">Bülten</a></li>
+      </ul>
+      </div>
+    </div>
+  </div>
+  </footer>
 
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>

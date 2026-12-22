@@ -3,7 +3,7 @@
      printed by hand beside the exact lines. CSS uses it only once <html class="siber"> says it exists.
    - decode: the mono tags ([01] ..., step labels) run through signs for an instant when first seen, then stand.
    - codes: a project's code (P-01) does the same when the pointer enters its card.
-   - the hero panel reads the pointer's place like an instrument (x, y in px of the frame).
+   - the application form takes the field named in the address; the Congress's frame lights inward once when first seen.
    - the footer's measure: requests, weight, third-party requests and cookies, counted in the visitor's own browser.
    Reduced motion: nothing decodes; the measure still works. No dependency. */
 const html = document.documentElement;
@@ -63,21 +63,20 @@ if (fine) document.querySelectorAll('.proje').forEach(card => {
   if (kod && kod.firstChild) card.addEventListener('pointerenter', () => decode(kod.firstChild, 280));
 });
 
-/* ---- the hero panel reads the pointer */
-for (const panel of document.querySelectorAll('.sema')) {
-  const xy = panel.querySelector('[data-kk-xy]');
-  if (!xy || !fine) continue;
-  const rest = xy.textContent, pad = v => String(Math.max(0, Math.round(v))).padStart(4, '0');
-  let raf = 0;
-  panel.addEventListener('pointermove', e => {
-    if (raf) return;
-    raf = requestAnimationFrame(() => {
-      raf = 0;
-      const r = panel.getBoundingClientRect();
-      xy.textContent = `x:${pad(e.clientX - r.left)} y:${pad(e.clientY - r.top)}`;
-    });
-  });
-  panel.addEventListener('pointerleave', () => { xy.textContent = rest; });
+/* ---- the form takes the field it was asked for: kulucka.html?alan=Medya#basvur */
+{
+  const ask = new URLSearchParams(location.search).get('alan'), group = document.getElementById('f-group');
+  if (ask && group) {
+    const low = v => v.toLocaleLowerCase('tr').normalize('NFC');
+    const hit = [...group.options].find(o => low(o.text) === low(ask));
+    if (hit) group.selectedIndex = hit.index;
+  }
+}
+
+/* ---- the Congress's frame: the light runs inward once, when it is first seen (site.css, .kc); the closing star turns into place (.kapanis__yildiz) */
+if (!still && 'IntersectionObserver' in window) {
+  const io = new IntersectionObserver(list => { for (const e of list) if (e.isIntersecting) { io.unobserve(e.target); e.target.classList.add('is-goruldu'); } }, { threshold: 0.6 });
+  document.querySelectorAll('.kc, .kapanis__yildiz').forEach(el => io.observe(el));
 }
 
 /* ---- the measure: counted here, in this browser, each time the footer comes into view */

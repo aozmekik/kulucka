@@ -11,7 +11,7 @@
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#480c0a">
 <meta name="site-kind" content="software">
 <meta name="page-type" content="software">
 <link rel="preload" href="fonts/instrument-sans-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -22,10 +22,10 @@
 <link rel="stylesheet" href="assets/icons/icon.css">
 <style>
 :root {
-  --p-bg: #ffffff; --p-surface: #f4f4f4; --p-ink: #141414; --p-muted: #575757;
-  --p-accent: #c0191f; --p-accent-ink: #ffffff; --p-action: #c0191f; --p-action-ink: #ffffff;
-  --p-inv-bg: #141414; --p-inv-surface: #222222; --p-inv-ink: #ffffff; --p-inv-muted: #a3a3a3;
-  --p-inv-accent: #ffffff; --p-inv-accent-ink: #141414; --p-inv-action: #ffffff; --p-inv-action-ink: #141414;
+  --p-bg: #ffffff; --p-surface: #f3f3f1; --p-ink: #1f1c19; --p-muted: #5f574f;
+  --p-accent: #7a1f1a; --p-accent-ink: #ffffff; --p-action: #7a1f1a; --p-action-ink: #ffffff;
+  --p-inv-bg: #161311; --p-inv-surface: #2a2420; --p-inv-ink: #ffffff; --p-inv-muted: #aba29a;
+  --p-inv-accent: #ffffff; --p-inv-accent-ink: #161311; --p-inv-action: #ffffff; --p-inv-action-ink: #161311;
   --font-display: "Instrument Sans", system-ui, sans-serif;
   --font-text: "Instrument Sans", system-ui, sans-serif;
   --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
@@ -40,11 +40,20 @@
 <link rel="stylesheet" href="site.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 </head>
-<body class="alt" data-rozet="2">
+<body class="alt">
 <header class="nav">
+  <a class="skip-link" href="#top">İçeriğe geç</a>
+    <div class="kserit">
+    <div class="wrap kserit__ic">
+      <a class="kserit__ad" href="https://antisiyonizmkongresi.org/" target="_blank" rel="noopener"><svg class="kserit__yildiz" viewBox="-103 -103 206 206" aria-hidden="true" focusable="false"><path d="M100 0L0 100L-100 0L-0 -100ZM70.71 70.71L-70.71 70.71L-70.71 -70.71L70.71 -70.71Z" stroke-width="5"/><path d="M76.42 0L54.04 22.38L54.04 54.04L22.38 54.04L0 76.42L-22.38 54.04L-54.04 54.04L-54.04 22.38L-76.42 0L-54.04 -22.38L-54.04 -54.04L-22.38 -54.04L-0 -76.42L22.38 -54.04L54.04 -54.04L54.04 -22.38Z" stroke-width="4"/></svg><img src="assets/grafik/kongre-yazi-beyaz.svg" alt="Anti-Siyonizm Kongresi" width="314" height="18"><span class="sr-only"> sitesi, yeni sekmede açılır</span></a>
+      <ul class="kserit__baglar">
+        <li><a href="https://antisiyonizmkongresi.org/kongre-karar-sonuc-bildirgesi" target="_blank" rel="noopener">Karar Bildirgesi</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/cephe-toplantilari" target="_blank" rel="noopener">Cephe Toplantıları</a></li>
+      </ul>
+    </div>
+  </div>
   <div class="wrap nav__bar">
-    <a class="skip-link" href="#top">İçeriğe geç</a>
-    <a class="nav__logo" href="index.html"><span class="mark" data-mark="arc" aria-hidden="true"></span>Kuluçka</a>
+    <a class="nav__logo" href="index.html"><span class="mark" data-mark="elif" aria-hidden="true"></span>Kuluçka</a>
     <nav class="nav__links" aria-label="Ana menü">
       <div class="nav__item"><a class="nav__link" href="projeler.html" data-yer="projeler">Projeler</a></div>
       <div class="nav__item"><a class="nav__link" href="kulucka.html" data-yer="kulucka">Kuluçka</a></div>
@@ -54,7 +63,7 @@
           <div class="wrap grid">
             <div class="menu-col span-4">
               <p class="t-label">Yaklaşan</p>
-              <a href="hackathon.html">Hackathon: teknoloji başkaldırısı<span>Sakarya. Tarihi belirlenecek.</span></a>
+              <a href="hackathon.html">Anti-Siyonizm Hackathonu<span>Sosyal bilimleri de kapsayan, iki günlük proje yarışması. Sakarya, tarihi belirlenecek.</span></a>
             </div>
             <div class="menu-col span-4">
               <p class="t-label">Hepsi</p>
@@ -66,7 +75,7 @@
       <div class="nav__item"><a class="nav__link" href="katil.html" data-yer="katil">Katıl</a></div>
       <div class="nav__item"><a class="nav__link" href="guncellemeler.html" data-yer="guncellemeler" aria-current="page">Güncellemeler</a></div>
       <div class="nav__item"><a class="nav__link" href="hakkimizda.html" data-yer="hakkimizda">Hakkımızda</a></div>
-      <div class="nav__item"><a class="nav__link nav__link--dis" href="https://antisiyonizmkongresi.org/" target="_blank" rel="noopener">Kongre<svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M3 9l6-6M4.2 3H9v4.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only"> (yeni sekmede açılır)</span></a></div>
+      <div class="nav__item"><a class="nav__link" href="index.html#kongre">Kongre</a></div>
     </nav>
     <div class="nav__actions">
       <a class="btn btn--primary" href="kulucka.html#basvur">Proje başvur</a>
@@ -94,6 +103,16 @@
   <div class="wrap">
     <h2 class="sr-only" id="akis-h">Yazılar</h2>
     <div class="akis">
+      <article id="yann-yayinda" aria-labelledby="y0">
+        <div class="akis__meta"><b>Yayında</b><time datetime="2026-12-22">22 Aralık 2026</time></div>
+        <div>
+          <h2 id="y0">You Are Not Numbers yayında</h2>
+          <div class="yazi">
+            <p>Filistinli genç yazarların “Biz rakam değiliz” sözüne buradan verilen cevap artık kendi sitesinde: Filistin'e yazılmış mektuplar, şiirler, resimler ve sesli okumalar <a href="https://youarenotnumbers.org/" target="_blank" rel="noopener">youarenotnumbers.org</a> adresinde yayınlanıyor.</p>
+            <p>Herkes yazabilir. <a href="https://youarenotnumbers.org/mektup-gonder" target="_blank" rel="noopener">Mektup, şiir ya da resim gönder</a>; yenileri Instagram'da <a href="https://www.instagram.com/youarenotnumbers/" target="_blank" rel="noopener">@youarenotnumbers</a> hesabından izle.</p>
+          </div>
+        </div>
+      </article>
       <article id="basvurular-acildi" aria-labelledby="y1">
         <div class="akis__meta"><b>Duyuru</b><time datetime="2026-11-12" data-assumed>12 Kasım 2026</time></div>
         <div>
@@ -110,7 +129,7 @@
         <div>
           <h2 id="y2">Çalışma gruplarından ilk on sorun geldi</h2>
           <div class="yazi">
-            <p>İktisattan sağlığa çalışma grupları ihtiyaçlarını kuluçkaya yazdı. Bunlardan ikisi yapıma geçti: Ağ Haritası ve You Are Not Numbers. Üçü hâlâ ekip bekliyor.</p>
+            <p>İktisattan sağlığa çalışma grupları ihtiyaçlarını kuluçkaya yazdı. Bunlardan ikisi yapıma geçti: Ağ Haritası ve You Are Not Numbers. Üçü ekip bekliyor.</p>
             <p><a href="projeler.html">Projelerin listesine git</a></p>
           </div>
         </div>
@@ -120,7 +139,7 @@
         <div>
           <h2 id="y3">Bülten Okuyucu yayında</h2>
           <div class="yazi">
-            <p>Kongre bültenini telefonda rahat okunur hale getiren Bülten Okuyucu, kuluçkadan yayına çıkan ilk araç oldu. Kodu açık lisansla yayınlandı; bülteni başka dillere çevirecek gönüllüler aranıyor.</p>
+            <p>Kongre bültenini telefonda rahat okunur hale getiren Bülten Okuyucu, kuluçkadan yayına çıkan ilk araç oldu. Kodu açık lisansla yayınlandı.</p>
           </div>
         </div>
       </article>
@@ -150,7 +169,7 @@
         <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
-          <a class="nav__logo" href="index.html"><span class="mark" data-mark="arc" aria-hidden="true"></span>Kuluçka</a>
+          <a class="nav__logo" href="index.html"><span class="mark" data-mark="elif" aria-hidden="true"></span>Kuluçka</a>
           <p class="footer__lede">Anti-Siyonizm Kongresi'nin Ar‑Ge kuluçkası.</p>
           <form class="form bulten" id="bulten" action="mailto:antisiyonizmkongresi@gmail.com?subject=B%C3%BClten%20aboneli%C4%9Fi" method="post" enctype="text/plain" data-endpoint="" data-sent="Bülten aboneliğin bize ulaştı." novalidate>
             <div class="field"><label for="b-eposta">Bülten için e-posta</label>
@@ -197,7 +216,22 @@
       </div>
     </div>
       </div>
-</footer>
+    <div class="kapanis">
+    <div class="wrap">
+      <a class="kapanis__ad" href="https://antisiyonizmkongresi.org/" target="_blank" rel="noopener"><svg class="kapanis__yildiz" viewBox="-101 -101 202 202" aria-hidden="true" focusable="false"><path class="dis" d="M100 0L0 100L-100 0L-0 -100ZM70.71 70.71L-70.71 70.71L-70.71 -70.71L70.71 -70.71Z"/><path class="ince" d="M76.42 0L54.04 22.38L54.04 54.04L22.38 54.04L0 76.42L-22.38 54.04L-54.04 54.04L-54.04 22.38L-76.42 0L-54.04 -22.38L-54.04 -54.04L-22.38 -54.04L-0 -76.42L22.38 -54.04L54.04 -54.04L54.04 -22.38Z"/><path class="oz" d="M15 0L10.61 4.39L10.61 10.61L4.39 10.61L0 15L-4.39 10.61L-10.61 10.61L-10.61 4.39L-15 0L-10.61 -4.39L-10.61 -10.61L-4.39 -10.61L-0 -15L4.39 -10.61L10.61 -10.61L10.61 -4.39Z"/></svg><img src="assets/grafik/kongre-yazi-beyaz.svg" alt="Anti-Siyonizm Kongresi" width="860" height="49" loading="lazy" decoding="async"><span class="sr-only"> sitesi, yeni sekmede açılır</span></a>
+      <div class="kapanis__alt">
+        <a class="kapanis__kulucka" href="index.html"><span class="mark" data-mark="elif" aria-hidden="true"></span>Kuluçka</a>
+        <ul class="kapanis__baglar">
+        <li><a href="https://antisiyonizmkongresi.org/biz-kimiz" target="_blank" rel="noopener">Biz kimiz</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/kongre-karar-sonuc-bildirgesi" target="_blank" rel="noopener">Karar Bildirgesi</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/cephe-toplantilari" target="_blank" rel="noopener">Cephe Toplantıları</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/tebligler" target="_blank" rel="noopener">Tebliğler</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/bulten" target="_blank" rel="noopener">Bülten</a></li>
+      </ul>
+      </div>
+    </div>
+  </div>
+  </footer>
 
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>

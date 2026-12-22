@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Teknoloji başkaldırısı: Anti-Siyonizm Hackathonu</title>
-<meta name="description" content="Çok temalı anti-siyonist fikir ve proje üretim yarışması. İki gün, beş tema, tek jüri. Sakarya; tarihi belirlenecek.">
+<meta name="description" content="Teknofest benzeri bir proje yarışması; farkı, sosyal bilimlerin de içinde olması. İki gün, beş tema, tek jüri. Sakarya; tarihi belirlenecek.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Teknoloji başkaldırısı: Anti-Siyonizm Hackathonu">
-<meta property="og:description" content="Çok temalı anti-siyonist fikir ve proje üretim yarışması. İki gün, beş tema, tek jüri. Sakarya; tarihi belirlenecek.">
+<meta property="og:description" content="Teknofest benzeri bir proje yarışması; farkı, sosyal bilimlerin de içinde olması. İki gün, beş tema, tek jüri. Sakarya; tarihi belirlenecek.">
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#480c0a">
 <meta name="site-kind" content="software">
 <meta name="page-type" content="software">
 <link rel="preload" href="fonts/instrument-sans-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -22,10 +22,10 @@
 <link rel="stylesheet" href="assets/icons/icon.css">
 <style>
 :root {
-  --p-bg: #ffffff; --p-surface: #f4f4f4; --p-ink: #141414; --p-muted: #575757;
-  --p-accent: #c0191f; --p-accent-ink: #ffffff; --p-action: #c0191f; --p-action-ink: #ffffff;
-  --p-inv-bg: #141414; --p-inv-surface: #222222; --p-inv-ink: #ffffff; --p-inv-muted: #a3a3a3;
-  --p-inv-accent: #ffffff; --p-inv-accent-ink: #141414; --p-inv-action: #ffffff; --p-inv-action-ink: #141414;
+  --p-bg: #ffffff; --p-surface: #f3f3f1; --p-ink: #1f1c19; --p-muted: #5f574f;
+  --p-accent: #7a1f1a; --p-accent-ink: #ffffff; --p-action: #7a1f1a; --p-action-ink: #ffffff;
+  --p-inv-bg: #161311; --p-inv-surface: #2a2420; --p-inv-ink: #ffffff; --p-inv-muted: #aba29a;
+  --p-inv-accent: #ffffff; --p-inv-accent-ink: #161311; --p-inv-action: #ffffff; --p-inv-action-ink: #161311;
   --font-display: "Instrument Sans", system-ui, sans-serif;
   --font-text: "Instrument Sans", system-ui, sans-serif;
   --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
@@ -40,11 +40,20 @@
 <link rel="stylesheet" href="site.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 </head>
-<body class="alt hk ground-inverse" data-rozet="3">
+<body class="alt hk ground-inverse">
 <header class="nav">
+  <a class="skip-link" href="#top">İçeriğe geç</a>
+    <div class="kserit">
+    <div class="wrap kserit__ic">
+      <a class="kserit__ad" href="https://antisiyonizmkongresi.org/" target="_blank" rel="noopener"><svg class="kserit__yildiz" viewBox="-103 -103 206 206" aria-hidden="true" focusable="false"><path d="M100 0L0 100L-100 0L-0 -100ZM70.71 70.71L-70.71 70.71L-70.71 -70.71L70.71 -70.71Z" stroke-width="5"/><path d="M76.42 0L54.04 22.38L54.04 54.04L22.38 54.04L0 76.42L-22.38 54.04L-54.04 54.04L-54.04 22.38L-76.42 0L-54.04 -22.38L-54.04 -54.04L-22.38 -54.04L-0 -76.42L22.38 -54.04L54.04 -54.04L54.04 -22.38Z" stroke-width="4"/></svg><img src="assets/grafik/kongre-yazi-beyaz.svg" alt="Anti-Siyonizm Kongresi" width="314" height="18"><span class="sr-only"> sitesi, yeni sekmede açılır</span></a>
+      <ul class="kserit__baglar">
+        <li><a href="https://antisiyonizmkongresi.org/kongre-karar-sonuc-bildirgesi" target="_blank" rel="noopener">Karar Bildirgesi</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/cephe-toplantilari" target="_blank" rel="noopener">Cephe Toplantıları</a></li>
+      </ul>
+    </div>
+  </div>
   <div class="wrap nav__bar">
-    <a class="skip-link" href="#top">İçeriğe geç</a>
-    <a class="nav__logo" href="index.html"><span class="mark" data-mark="arc" aria-hidden="true"></span>Kuluçka</a>
+    <a class="nav__logo" href="index.html"><span class="mark" data-mark="elif" aria-hidden="true"></span>Kuluçka</a>
     <nav class="nav__links" aria-label="Ana menü">
       <div class="nav__item"><a class="nav__link" href="projeler.html" data-yer="projeler">Projeler</a></div>
       <div class="nav__item"><a class="nav__link" href="kulucka.html" data-yer="kulucka">Kuluçka</a></div>
@@ -54,7 +63,7 @@
           <div class="wrap grid">
             <div class="menu-col span-4">
               <p class="t-label">Yaklaşan</p>
-              <a href="hackathon.html">Hackathon: teknoloji başkaldırısı<span>Sakarya. Tarihi belirlenecek.</span></a>
+              <a href="hackathon.html">Anti-Siyonizm Hackathonu<span>Sosyal bilimleri de kapsayan, iki günlük proje yarışması. Sakarya, tarihi belirlenecek.</span></a>
             </div>
             <div class="menu-col span-4">
               <p class="t-label">Hepsi</p>
@@ -66,7 +75,7 @@
       <div class="nav__item"><a class="nav__link" href="katil.html" data-yer="katil">Katıl</a></div>
       <div class="nav__item"><a class="nav__link" href="guncellemeler.html" data-yer="guncellemeler">Güncellemeler</a></div>
       <div class="nav__item"><a class="nav__link" href="hakkimizda.html" data-yer="hakkimizda">Hakkımızda</a></div>
-      <div class="nav__item"><a class="nav__link nav__link--dis" href="https://antisiyonizmkongresi.org/" target="_blank" rel="noopener">Kongre<svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M3 9l6-6M4.2 3H9v4.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only"> (yeni sekmede açılır)</span></a></div>
+      <div class="nav__item"><a class="nav__link" href="index.html#kongre">Kongre</a></div>
     </nav>
     <div class="nav__actions">
       <a class="btn btn--primary" href="kulucka.html#basvur">Proje başvur</a>
@@ -82,20 +91,33 @@
   <img class="hk-sprey hk-sprey--sican" src="assets/img/sprey/sican.svg" alt="Banksy: sapanla nişan alan sıçan (Batı Şeria duvarının dibinde yapılmış şablon)" width="1168" height="1200" decoding="async">
   <figure class="hk-kare hk-kare--dik"><img src="assets/img/hackathon/gokkusagi.webp" srcset="assets/img/hackathon/gokkusagi-k.webp 480w, assets/img/hackathon/gokkusagi.webp 1000w" sizes="(max-width: 639px) 38vw, (max-width: 1023px) 32vw, 360px" alt="Kemâleddin Fârisî'nin gökkuşağı çizimi: ışık ışınlarının damla içinde kırılıp yansımasını gösteren kırmızı ve siyah çizgiler, 1300 dolayı" width="1000" height="1307"><figcaption>Kemâleddin Fârisî · gökkuşağının çizimi · 1300</figcaption></figure>
   <div class="hk-seritler" aria-hidden="true">
-    <div class="hk-serit hk-serit--1"><div class="hk-serit__akis"><span>TEKNOLOJİ BAŞKALDIRISI</span><i>///</i><span>ANTİ-SİYONİZM HACKATHONU</span><i>///</i><span>SAKARYA</span><i>///</i><span>TEKNOLOJİ BAŞKALDIRISI</span><i>///</i><span>ANTİ-SİYONİZM HACKATHONU</span><i>///</i><span>SAKARYA</span><i>///</i><span>TEKNOLOJİ BAŞKALDIRISI</span><i>///</i><span>ANTİ-SİYONİZM HACKATHONU</span><i>///</i><span>SAKARYA</span><i>///</i><span>TEKNOLOJİ BAŞKALDIRISI</span><i>///</i><span>ANTİ-SİYONİZM HACKATHONU</span><i>///</i><span>SAKARYA</span><i>///</i><span>TEKNOLOJİ BAŞKALDIRISI</span><i>///</i><span>ANTİ-SİYONİZM HACKATHONU</span><i>///</i><span>SAKARYA</span><i>///</i><span>TEKNOLOJİ BAŞKALDIRISI</span><i>///</i><span>ANTİ-SİYONİZM HACKATHONU</span><i>///</i><span>SAKARYA</span><i>///</i></div></div>
-    <div class="hk-serit hk-serit--2"><div class="hk-serit__akis"><span>TARİH BELİRLENECEK</span><i>///</i><span>İKİ GÜN</span><i>///</i><span>BEŞ TEMA</span><i>///</i><span>TEK JÜRİ</span><i>///</i><span>TARİH BELİRLENECEK</span><i>///</i><span>İKİ GÜN</span><i>///</i><span>BEŞ TEMA</span><i>///</i><span>TEK JÜRİ</span><i>///</i><span>TARİH BELİRLENECEK</span><i>///</i><span>İKİ GÜN</span><i>///</i><span>BEŞ TEMA</span><i>///</i><span>TEK JÜRİ</span><i>///</i><span>TARİH BELİRLENECEK</span><i>///</i><span>İKİ GÜN</span><i>///</i><span>BEŞ TEMA</span><i>///</i><span>TEK JÜRİ</span><i>///</i><span>TARİH BELİRLENECEK</span><i>///</i><span>İKİ GÜN</span><i>///</i><span>BEŞ TEMA</span><i>///</i><span>TEK JÜRİ</span><i>///</i><span>TARİH BELİRLENECEK</span><i>///</i><span>İKİ GÜN</span><i>///</i><span>BEŞ TEMA</span><i>///</i><span>TEK JÜRİ</span><i>///</i></div></div>
+    <div class="hk-serit hk-serit--1"><div class="hk-serit__akis"><span>TEKNOLOJİ BAŞKALDIRISI</span><i class="ikil"><b></b><i></i><b></b></i><span>ANTİ-SİYONİZM HACKATHONU</span><i class="ikil"><b></b><i></i><b></b></i><span>SAKARYA</span><i class="ikil"><b></b><i></i><b></b></i><span>TEKNOLOJİ BAŞKALDIRISI</span><i class="ikil"><b></b><i></i><b></b></i><span>ANTİ-SİYONİZM HACKATHONU</span><i class="ikil"><b></b><i></i><b></b></i><span>SAKARYA</span><i class="ikil"><b></b><i></i><b></b></i><span>TEKNOLOJİ BAŞKALDIRISI</span><i class="ikil"><b></b><i></i><b></b></i><span>ANTİ-SİYONİZM HACKATHONU</span><i class="ikil"><b></b><i></i><b></b></i><span>SAKARYA</span><i class="ikil"><b></b><i></i><b></b></i><span>TEKNOLOJİ BAŞKALDIRISI</span><i class="ikil"><b></b><i></i><b></b></i><span>ANTİ-SİYONİZM HACKATHONU</span><i class="ikil"><b></b><i></i><b></b></i><span>SAKARYA</span><i class="ikil"><b></b><i></i><b></b></i><span>TEKNOLOJİ BAŞKALDIRISI</span><i class="ikil"><b></b><i></i><b></b></i><span>ANTİ-SİYONİZM HACKATHONU</span><i class="ikil"><b></b><i></i><b></b></i><span>SAKARYA</span><i class="ikil"><b></b><i></i><b></b></i><span>TEKNOLOJİ BAŞKALDIRISI</span><i class="ikil"><b></b><i></i><b></b></i><span>ANTİ-SİYONİZM HACKATHONU</span><i class="ikil"><b></b><i></i><b></b></i><span>SAKARYA</span><i class="ikil"><b></b><i></i><b></b></i></div></div>
+    <div class="hk-serit hk-serit--2"><div class="hk-serit__akis"><span>TARİH BELİRLENECEK</span><i class="ikil"><b></b><i></i><b></b></i><span>İKİ GÜN</span><i class="ikil"><b></b><i></i><b></b></i><span>BEŞ TEMA</span><i class="ikil"><b></b><i></i><b></b></i><span>TEK JÜRİ</span><i class="ikil"><b></b><i></i><b></b></i><span>TARİH BELİRLENECEK</span><i class="ikil"><b></b><i></i><b></b></i><span>İKİ GÜN</span><i class="ikil"><b></b><i></i><b></b></i><span>BEŞ TEMA</span><i class="ikil"><b></b><i></i><b></b></i><span>TEK JÜRİ</span><i class="ikil"><b></b><i></i><b></b></i><span>TARİH BELİRLENECEK</span><i class="ikil"><b></b><i></i><b></b></i><span>İKİ GÜN</span><i class="ikil"><b></b><i></i><b></b></i><span>BEŞ TEMA</span><i class="ikil"><b></b><i></i><b></b></i><span>TEK JÜRİ</span><i class="ikil"><b></b><i></i><b></b></i><span>TARİH BELİRLENECEK</span><i class="ikil"><b></b><i></i><b></b></i><span>İKİ GÜN</span><i class="ikil"><b></b><i></i><b></b></i><span>BEŞ TEMA</span><i class="ikil"><b></b><i></i><b></b></i><span>TEK JÜRİ</span><i class="ikil"><b></b><i></i><b></b></i><span>TARİH BELİRLENECEK</span><i class="ikil"><b></b><i></i><b></b></i><span>İKİ GÜN</span><i class="ikil"><b></b><i></i><b></b></i><span>BEŞ TEMA</span><i class="ikil"><b></b><i></i><b></b></i><span>TEK JÜRİ</span><i class="ikil"><b></b><i></i><b></b></i><span>TARİH BELİRLENECEK</span><i class="ikil"><b></b><i></i><b></b></i><span>İKİ GÜN</span><i class="ikil"><b></b><i></i><b></b></i><span>BEŞ TEMA</span><i class="ikil"><b></b><i></i><b></b></i><span>TEK JÜRİ</span><i class="ikil"><b></b><i></i><b></b></i></div></div>
   </div>
   <div class="wrap">
     <p class="hk-ust"><span>Sakarya</span><span class="etiket etiket--kirmizi" style="--aci: -3deg">TARİH BELİRLENECEK</span></p>
-    <h1 id="hk-h">TEKNOLOJİ <span class="hk-vurgu">BAŞKALDIRISI</span></h1>
+    <h1 id="hk-h">TEKNOLOJİ <span class="hk-vurgu">BAŞKALDIRISI<span class="imlec" aria-hidden="true"></span></span></h1>
     <p class="hk-alt">Anti-Siyonizm Hackathonu</p>
-    <p class="t-lead">Çok temalı anti-siyonist fikir ve proje üretim yarışması. Tıp, hukuk, medya ve yazılımdan takımlar iki günde fikrini çalışan bir örneğe çevirir.</p>
+    <p class="t-lead">Teknofest benzeri bir proje yarışması; farkı, sosyal bilimlerin de içinde olması. Hukuk, medya, iktisat, tıp ve yazılımdan takımlar iki günde fikrini çalışan bir örneğe çevirir.</p>
     <div class="btn-row"><a class="btn btn--primary" href="katil.html#gonullu">Takımını kaydet</a><a class="btn btn--secondary" href="#program">Programı gör</a></div>
     <dl class="hk-sayilar">
-      <div><dt>gün</dt><dd>2</dd></div><div><dt>tema</dt><dd>5</dd></div><div><dt>ölçüt</dt><dd>4</dd></div><div><dt>jüri</dt><dd>1</dd></div>
+      <div><dt>gün <span class="ikil" aria-hidden="true"><b></b><i></i></span></dt><dd>2</dd></div><div><dt>tema <span class="ikil" aria-hidden="true"><b></b><i></i><b></b></span></dt><dd>5</dd></div><div><dt>ölçüt <span class="ikil" aria-hidden="true"><b></b><i></i><i></i></span></dt><dd>4</dd></div><div><dt>jüri <span class="ikil" aria-hidden="true"><b></b></span></dt><dd>1</dd></div>
     </dl>
   </div>
   <button class="hk-dur" type="button" aria-pressed="false" aria-label="Akan şeritleri durdur" data-hk-dur><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3.5 2.5h2.4v9H3.5zM8.1 2.5h2.4v9H8.1z"/></svg></button>
+</section>
+
+<section class="hk-bolum" id="nedir" aria-labelledby="nedir-h">
+    <div class="wrap">
+    <div class="hk-bas"><h2 id="nedir-h">Hackathon nedir?</h2>
+    <p class="t-lead">Takımların kısa sürede bir soruna çözüm bulduğu, bulduğunu jüriye gösterdiği yarışmadır. Bu hackathonun konusu siyonizme karşı fikirler ve projelerdir. Bir sorunu iyi biliyorsan gelmen yeter; çözümü takımınla birlikte, mentorların yanında kurarsın.</p></div>
+    <div class="hk-kiyas">
+      <div><h3>Teknofest'te olduğu gibi</h3>
+        <ul><li>Takımla yarışırsın.</li><li>Projeni belli bir sürede çıkarırsın.</li><li>Sonucu jüriye sunarsın.</li><li>Yarışma ödül töreniyle biter.</li></ul></div>
+      <div class="hk-kiyas__ek"><h3>Burada ek olarak</h3>
+        <ul><li>Hukuk, medya, iktisat ve eğitim, teknolojiyle aynı yarışmada yer alır.</li><li>Takımın tek bir temaya bağlı kalmaz; farklı alanlardan kişiler birlikte çalışır.</li><li>Kod bilmen şart değil. Takımın yoksa ilk gün kurulan takımlardan birine katılırsın.</li><li>Yarışma bitince fikrini kuluçkaya getirip projeye çevirebilirsin.</li></ul></div>
+    </div>
+  </div>
 </section>
 
 <section class="hk-bolum" id="cerceve" aria-labelledby="cerceve-h">
@@ -131,9 +153,9 @@
     <div class="hk-bas hk-bas--eser"><h2 id="basliklar-h">Özneleştirme formülünün zorunlu başlıkları</h2>
     <figure class="hk-levha hk-levha--tomar"><img src="assets/img/hackathon/topkapi-tomar.webp" srcset="assets/img/hackathon/topkapi-tomar-k.webp 640w, assets/img/hackathon/topkapi-tomar.webp 1400w" sizes="(max-width: 1023px) 92vw, 460px" alt="Topkapı tomarı, kare Kûfî yazı örnekleri, 15. yüzyıl" width="1400" height="823" loading="lazy" decoding="async"><figcaption>Topkapı tomarı · kare Kûfî · 15. yy</figcaption></figure></div>
     <ol class="hk-uc">
-      <li><h3>Hareketin karizması ve Müslüman özgüveni</h3><p>Kendilerine ait olmayan modern zamanın içerisinde yaşayan Müslümanlar, yenilginin teolojisinde, kolektif bilinçdışılarında tarihin üzüntüsünü ve “ezikliği” deneyimlemektedirler. Bu yüzden hareketin yeni bir dil ve Müslüman özgüvenine kaynaklık edecek bir hazne inşa etmesi gerekir. Bunu da İslam inancını özgün haliyle, modern biçimler üzerinden dışavurmak yoluyla yapması gerekir.</p></li>
-      <li><h3>Karizmatik figürler</h3><p>Gazze, sistem-karşıtıdır. İntifada, dünya sistemine karşı bir ayaklanmadır. Küresel intifadanın bazı figürlerini çağırmak, öncü hareketin gereksindiği bir unsur olacaktır. Bu, küresel intifadanın gücünden yerel intifadaya bir güç kesbedebilmek içindir.</p></li>
-      <li><h3>Hackathon</h3><p>Hareket; program öncesi, program esnası ve sonrasında; tıp, hukuk, medya, teknoloji ve sair birçok alanda yeni anti-siyonist temalı fikirler ve projeler için bir kuluçka merkezi olacaktır. Bu, hem paydaş ağı, diyalog ve fikir üretme zemini olarak devam edecek; üniversitede öğrenciler yoğun bir biçimde fikir üretip sunacaklar.</p></li>
+      <li><span class="ikil" aria-hidden="true"><i></i><b></b></span><h3>Hareketin karizması ve Müslüman özgüveni</h3><p>Kendilerine ait olmayan modern zamanın içerisinde yaşayan Müslümanlar, yenilginin teolojisinde, kolektif bilinçdışılarında tarihin üzüntüsünü ve “ezikliği” deneyimlemektedirler. Bu yüzden hareketin yeni bir dil ve Müslüman özgüvenine kaynaklık edecek bir hazne inşa etmesi gerekir. Bunu da İslam inancını özgün haliyle, modern biçimler üzerinden dışavurmak yoluyla yapması gerekir.</p></li>
+      <li><span class="ikil" aria-hidden="true"><b></b><i></i></span><h3>Karizmatik figürler</h3><p>Gazze, sistem-karşıtıdır. İntifada, dünya sistemine karşı bir ayaklanmadır. Küresel intifadanın bazı figürlerini çağırmak, öncü hareketin gereksindiği bir unsur olacaktır. Bu, küresel intifadanın gücünden yerel intifadaya bir güç kesbedebilmek içindir.</p></li>
+      <li><span class="ikil" aria-hidden="true"><b></b><b></b></span><h3>Hackathon</h3><p>Hareket; program öncesi, program esnası ve sonrasında; tıp, hukuk, medya, teknoloji ve sair birçok alanda yeni anti-siyonist temalı fikirler ve projeler için bir kuluçka merkezi olacaktır. Bu, hem paydaş ağı, diyalog ve fikir üretme zemini olarak devam edecek; üniversitede öğrenciler yoğun bir biçimde fikir üretip sunacaklar.</p></li>
     </ol>
   </div>
 </section>
@@ -241,7 +263,7 @@
         <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
-          <a class="nav__logo" href="index.html"><span class="mark" data-mark="arc" aria-hidden="true"></span>Kuluçka</a>
+          <a class="nav__logo" href="index.html"><span class="mark" data-mark="elif" aria-hidden="true"></span>Kuluçka</a>
           <p class="footer__lede">Anti-Siyonizm Kongresi'nin Ar‑Ge kuluçkası.</p>
           <form class="form bulten" id="bulten" action="mailto:antisiyonizmkongresi@gmail.com?subject=B%C3%BClten%20aboneli%C4%9Fi" method="post" enctype="text/plain" data-endpoint="" data-sent="Bülten aboneliğin bize ulaştı." novalidate>
             <div class="field"><label for="b-eposta">Bülten için e-posta</label>
@@ -288,7 +310,22 @@
       </div>
     </div>
       </div>
-</footer>
+    <div class="kapanis">
+    <div class="wrap">
+      <a class="kapanis__ad" href="https://antisiyonizmkongresi.org/" target="_blank" rel="noopener"><svg class="kapanis__yildiz" viewBox="-101 -101 202 202" aria-hidden="true" focusable="false"><path class="dis" d="M100 0L0 100L-100 0L-0 -100ZM70.71 70.71L-70.71 70.71L-70.71 -70.71L70.71 -70.71Z"/><path class="ince" d="M76.42 0L54.04 22.38L54.04 54.04L22.38 54.04L0 76.42L-22.38 54.04L-54.04 54.04L-54.04 22.38L-76.42 0L-54.04 -22.38L-54.04 -54.04L-22.38 -54.04L-0 -76.42L22.38 -54.04L54.04 -54.04L54.04 -22.38Z"/><path class="oz" d="M15 0L10.61 4.39L10.61 10.61L4.39 10.61L0 15L-4.39 10.61L-10.61 10.61L-10.61 4.39L-15 0L-10.61 -4.39L-10.61 -10.61L-4.39 -10.61L-0 -15L4.39 -10.61L10.61 -10.61L10.61 -4.39Z"/></svg><img src="assets/grafik/kongre-yazi-beyaz.svg" alt="Anti-Siyonizm Kongresi" width="860" height="49" loading="lazy" decoding="async"><span class="sr-only"> sitesi, yeni sekmede açılır</span></a>
+      <div class="kapanis__alt">
+        <a class="kapanis__kulucka" href="index.html"><span class="mark" data-mark="elif" aria-hidden="true"></span>Kuluçka</a>
+        <ul class="kapanis__baglar">
+        <li><a href="https://antisiyonizmkongresi.org/biz-kimiz" target="_blank" rel="noopener">Biz kimiz</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/kongre-karar-sonuc-bildirgesi" target="_blank" rel="noopener">Karar Bildirgesi</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/cephe-toplantilari" target="_blank" rel="noopener">Cephe Toplantıları</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/tebligler" target="_blank" rel="noopener">Tebliğler</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/bulten" target="_blank" rel="noopener">Bülten</a></li>
+      </ul>
+      </div>
+    </div>
+  </div>
+  </footer>
 
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>

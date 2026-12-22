@@ -11,7 +11,7 @@
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#480c0a">
 <meta name="site-kind" content="software">
 <meta name="page-type" content="software">
 <link rel="preload" href="fonts/instrument-sans-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -22,10 +22,10 @@
 <link rel="stylesheet" href="assets/icons/icon.css">
 <style>
 :root {
-  --p-bg: #ffffff; --p-surface: #f4f4f4; --p-ink: #141414; --p-muted: #575757;
-  --p-accent: #c0191f; --p-accent-ink: #ffffff; --p-action: #c0191f; --p-action-ink: #ffffff;
-  --p-inv-bg: #141414; --p-inv-surface: #222222; --p-inv-ink: #ffffff; --p-inv-muted: #a3a3a3;
-  --p-inv-accent: #ffffff; --p-inv-accent-ink: #141414; --p-inv-action: #ffffff; --p-inv-action-ink: #141414;
+  --p-bg: #ffffff; --p-surface: #f3f3f1; --p-ink: #1f1c19; --p-muted: #5f574f;
+  --p-accent: #7a1f1a; --p-accent-ink: #ffffff; --p-action: #7a1f1a; --p-action-ink: #ffffff;
+  --p-inv-bg: #161311; --p-inv-surface: #2a2420; --p-inv-ink: #ffffff; --p-inv-muted: #aba29a;
+  --p-inv-accent: #ffffff; --p-inv-accent-ink: #161311; --p-inv-action: #ffffff; --p-inv-action-ink: #161311;
   --font-display: "Instrument Sans", system-ui, sans-serif;
   --font-text: "Instrument Sans", system-ui, sans-serif;
   --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
@@ -40,11 +40,20 @@
 <link rel="stylesheet" href="site.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 </head>
-<body class="alt" data-rozet="1">
+<body class="alt">
 <header class="nav">
+  <a class="skip-link" href="#top">İçeriğe geç</a>
+    <div class="kserit">
+    <div class="wrap kserit__ic">
+      <a class="kserit__ad" href="https://antisiyonizmkongresi.org/" target="_blank" rel="noopener"><svg class="kserit__yildiz" viewBox="-103 -103 206 206" aria-hidden="true" focusable="false"><path d="M100 0L0 100L-100 0L-0 -100ZM70.71 70.71L-70.71 70.71L-70.71 -70.71L70.71 -70.71Z" stroke-width="5"/><path d="M76.42 0L54.04 22.38L54.04 54.04L22.38 54.04L0 76.42L-22.38 54.04L-54.04 54.04L-54.04 22.38L-76.42 0L-54.04 -22.38L-54.04 -54.04L-22.38 -54.04L-0 -76.42L22.38 -54.04L54.04 -54.04L54.04 -22.38Z" stroke-width="4"/></svg><img src="assets/grafik/kongre-yazi-beyaz.svg" alt="Anti-Siyonizm Kongresi" width="314" height="18"><span class="sr-only"> sitesi, yeni sekmede açılır</span></a>
+      <ul class="kserit__baglar">
+        <li><a href="https://antisiyonizmkongresi.org/kongre-karar-sonuc-bildirgesi" target="_blank" rel="noopener">Karar Bildirgesi</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/cephe-toplantilari" target="_blank" rel="noopener">Cephe Toplantıları</a></li>
+      </ul>
+    </div>
+  </div>
   <div class="wrap nav__bar">
-    <a class="skip-link" href="#top">İçeriğe geç</a>
-    <a class="nav__logo" href="index.html"><span class="mark" data-mark="arc" aria-hidden="true"></span>Kuluçka</a>
+    <a class="nav__logo" href="index.html"><span class="mark" data-mark="elif" aria-hidden="true"></span>Kuluçka</a>
     <nav class="nav__links" aria-label="Ana menü">
       <div class="nav__item"><a class="nav__link" href="projeler.html" data-yer="projeler">Projeler</a></div>
       <div class="nav__item"><a class="nav__link" href="kulucka.html" data-yer="kulucka">Kuluçka</a></div>
@@ -54,7 +63,7 @@
           <div class="wrap grid">
             <div class="menu-col span-4">
               <p class="t-label">Yaklaşan</p>
-              <a href="hackathon.html">Hackathon: teknoloji başkaldırısı<span>Sakarya. Tarihi belirlenecek.</span></a>
+              <a href="hackathon.html">Anti-Siyonizm Hackathonu<span>Sosyal bilimleri de kapsayan, iki günlük proje yarışması. Sakarya, tarihi belirlenecek.</span></a>
             </div>
             <div class="menu-col span-4">
               <p class="t-label">Hepsi</p>
@@ -66,7 +75,7 @@
       <div class="nav__item"><a class="nav__link" href="katil.html" data-yer="katil">Katıl</a></div>
       <div class="nav__item"><a class="nav__link" href="guncellemeler.html" data-yer="guncellemeler">Güncellemeler</a></div>
       <div class="nav__item"><a class="nav__link" href="hakkimizda.html" data-yer="hakkimizda" aria-current="page">Hakkımızda</a></div>
-      <div class="nav__item"><a class="nav__link nav__link--dis" href="https://antisiyonizmkongresi.org/" target="_blank" rel="noopener">Kongre<svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M3 9l6-6M4.2 3H9v4.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only"> (yeni sekmede açılır)</span></a></div>
+      <div class="nav__item"><a class="nav__link" href="index.html#kongre">Kongre</a></div>
     </nav>
     <div class="nav__actions">
       <a class="btn btn--primary" href="kulucka.html#basvur">Proje başvur</a>
@@ -149,10 +158,15 @@
   <figure class="asi asi--orta asi--kagit asi--k3" style="--r: -3deg; --w: 104px"><img src="assets/img/asi/tezhip-pano.webp" srcset="assets/img/asi/tezhip-pano-k.webp 160w, assets/img/asi/tezhip-pano.webp 320w" sizes="104px" alt="Tezhipli başlık sayfasının bir kanadı: lacivert çerçeve içinde altın bezeme" width="320" height="520" loading="lazy" decoding="async"><figcaption class="sr-only">Acâibü'l-Mahlûkât, tezhipli başlık sayfası</figcaption></figure>
   <div class="wrap">
     <div class="grid grid--top">
-      <h2 class="span-5" id="kongre-h">Anti-Siyonizm Kongresi ile ilişki</h2>
+      <div class="span-5"><h2 id="kongre-h">Anti-Siyonizm Kongresi ile ilişki</h2>
+        <div class="kc">
+          <svg class="kc__cizim" viewBox="-104 -104 208 208" role="img" aria-label="Kongre logosunun çerçevesi içeri doğru yinelenir ve sıklaşır; en içte, dolu bir yıldız olarak kuluçka durur."><path class="kc__k" style="--n:0" d="M100 0L0 100L-100 0L-0 -100ZM70.71 70.71L-70.71 70.71L-70.71 -70.71L70.71 -70.71Z" stroke-width="3.93"/><path class="kc__k" style="--n:1" d="M76.42 0L54.04 22.38L54.04 54.04L22.38 54.04L0 76.42L-22.38 54.04L-54.04 54.04L-54.04 22.38L-76.42 0L-54.04 -22.38L-54.04 -54.04L-22.38 -54.04L-0 -76.42L22.38 -54.04L54.04 -54.04L54.04 -22.38Z" stroke-width="2.5"/><path class="kc__k" style="--n:2" d="M58.41 0L0 58.41L-58.41 0L-0 -58.41ZM41.3 41.3L-41.3 41.3L-41.3 -41.3L41.3 -41.3Z" stroke-width="2.29"/><path class="kc__k" style="--n:3" d="M44.64 0L31.56 13.07L31.56 31.56L13.07 31.56L0 44.64L-13.07 31.56L-31.56 31.56L-31.56 13.07L-44.64 0L-31.56 -13.07L-31.56 -31.56L-13.07 -31.56L-0 -44.64L13.07 -31.56L31.56 -31.56L31.56 -13.07Z" stroke-width="1.46"/><path class="kc__k" style="--n:4" d="M34.11 0L0 34.11L-34.11 0L-0 -34.11ZM24.12 24.12L-24.12 24.12L-24.12 -24.12L24.12 -24.12Z" stroke-width="1.34"/><path class="kc__k" style="--n:5" d="M26.07 0L18.44 7.64L18.44 18.44L7.64 18.44L0 26.07L-7.64 18.44L-18.44 18.44L-18.44 7.64L-26.07 0L-18.44 -7.64L-18.44 -18.44L-7.64 -18.44L-0 -26.07L7.64 -18.44L18.44 -18.44L18.44 -7.64Z" stroke-width="0.85"/><path class="kc__oz" d="M19.92 0L14.09 5.84L14.09 14.09L5.84 14.09L0 19.92L-5.84 14.09L-14.09 14.09L-14.09 5.84L-19.92 0L-14.09 -5.84L-14.09 -14.09L-5.84 -14.09L-0 -19.92L5.84 -14.09L14.09 -14.09L14.09 -5.84Z"/></svg>
+          <span class="kc__isaret" aria-hidden="true"></span>
+          <ol class="kc__adlar" aria-label="Dıştan içe"><li style="--x: 0.84; --y: 0.16"><b>Kongre</b></li><li style="--x: 0.76; --y: 0.24"><b>Cephe Toplantıları</b></li><li style="--x: 0.65; --y: 0.35"><b>Çalışma grupları</b></li><li style="--x: 0.6; --y: 0.5"><b>Kuluçka</b></li></ol>
+        </div>      </div>
       <div class="span-6 start-7 stack-5">
-        <p class="t-lead">Kuluçka, Anti-Siyonizm Kongresi'nin bir girişimidir. Kongre'nin kararları, çalışma grupları ve iletişim bilgileri Kongre'nin kendi sitesindedir.</p>
-        <div class="btn-row"><a class="btn btn--secondary" href="https://antisiyonizmkongresi.org" rel="noopener">Kongre'nin sitesine git</a></div>
+        <p class="t-lead">Kuluçka, Anti-Siyonizm Kongresi'nin bir parçasıdır. Karar Bildirgesi'nin 1. maddesi bir sonraki kongrenin tarihini “çalıştaylar, proje ve etkinlik gruplarının üreteceği çalışmalar doğrultusunda” belirler. Kuluçka, proje çalışmalarının yapıldığı yerdir.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="https://antisiyonizmkongresi.org/" target="_blank" rel="noopener">Kongre'nin sitesine git</a><a class="btn btn--secondary" href="https://antisiyonizmkongresi.org/kongre-karar-sonuc-bildirgesi" target="_blank" rel="noopener">Bildirgeyi oku</a></div>
         <ul class="rows">
           <li><span class="rows__name"><a href="ekip.html">Ekip</a></span><p>Kuluçkayı yürütenler ve açık görevler.</p></li>
           <li><span class="rows__name"><a href="sss.html">Sık sorulanlar</a></span><p>Başvuru, sahiplik ve gizlilik üzerine.</p></li>
@@ -175,7 +189,7 @@
         <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
-          <a class="nav__logo" href="index.html"><span class="mark" data-mark="arc" aria-hidden="true"></span>Kuluçka</a>
+          <a class="nav__logo" href="index.html"><span class="mark" data-mark="elif" aria-hidden="true"></span>Kuluçka</a>
           <p class="footer__lede">Anti-Siyonizm Kongresi'nin Ar‑Ge kuluçkası.</p>
           <form class="form bulten" id="bulten" action="mailto:antisiyonizmkongresi@gmail.com?subject=B%C3%BClten%20aboneli%C4%9Fi" method="post" enctype="text/plain" data-endpoint="" data-sent="Bülten aboneliğin bize ulaştı." novalidate>
             <div class="field"><label for="b-eposta">Bülten için e-posta</label>
@@ -222,7 +236,22 @@
       </div>
     </div>
       </div>
-</footer>
+    <div class="kapanis">
+    <div class="wrap">
+      <a class="kapanis__ad" href="https://antisiyonizmkongresi.org/" target="_blank" rel="noopener"><svg class="kapanis__yildiz" viewBox="-101 -101 202 202" aria-hidden="true" focusable="false"><path class="dis" d="M100 0L0 100L-100 0L-0 -100ZM70.71 70.71L-70.71 70.71L-70.71 -70.71L70.71 -70.71Z"/><path class="ince" d="M76.42 0L54.04 22.38L54.04 54.04L22.38 54.04L0 76.42L-22.38 54.04L-54.04 54.04L-54.04 22.38L-76.42 0L-54.04 -22.38L-54.04 -54.04L-22.38 -54.04L-0 -76.42L22.38 -54.04L54.04 -54.04L54.04 -22.38Z"/><path class="oz" d="M15 0L10.61 4.39L10.61 10.61L4.39 10.61L0 15L-4.39 10.61L-10.61 10.61L-10.61 4.39L-15 0L-10.61 -4.39L-10.61 -10.61L-4.39 -10.61L-0 -15L4.39 -10.61L10.61 -10.61L10.61 -4.39Z"/></svg><img src="assets/grafik/kongre-yazi-beyaz.svg" alt="Anti-Siyonizm Kongresi" width="860" height="49" loading="lazy" decoding="async"><span class="sr-only"> sitesi, yeni sekmede açılır</span></a>
+      <div class="kapanis__alt">
+        <a class="kapanis__kulucka" href="index.html"><span class="mark" data-mark="elif" aria-hidden="true"></span>Kuluçka</a>
+        <ul class="kapanis__baglar">
+        <li><a href="https://antisiyonizmkongresi.org/biz-kimiz" target="_blank" rel="noopener">Biz kimiz</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/kongre-karar-sonuc-bildirgesi" target="_blank" rel="noopener">Karar Bildirgesi</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/cephe-toplantilari" target="_blank" rel="noopener">Cephe Toplantıları</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/tebligler" target="_blank" rel="noopener">Tebliğler</a></li>
+        <li><a href="https://antisiyonizmkongresi.org/bulten" target="_blank" rel="noopener">Bülten</a></li>
+      </ul>
+      </div>
+    </div>
+  </div>
+  </footer>
 
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
