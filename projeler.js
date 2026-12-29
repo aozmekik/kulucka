@@ -27,7 +27,7 @@ if (box) {
       if (ok) n++;
     }
     for (const g of groups) {
-      const k = cards.filter(c => c.parentElement === g.grid && !c.hidden).length;
+      const k = cards.filter(c => g.grid.contains(c) && !c.hidden).length;      // a published card sits in its numbered frame (.pkn)
       g.el.hidden = k === 0;
       g.say.textContent = `${k} proje`;
       if (k) last = g;

@@ -73,12 +73,6 @@ if (fine) document.querySelectorAll('.proje').forEach(card => {
   }
 }
 
-/* ---- the Congress's frame: the light runs inward once, when it is first seen (site.css, .kc); the closing star turns into place (.kapanis__yildiz) */
-if (!still && 'IntersectionObserver' in window) {
-  const io = new IntersectionObserver(list => { for (const e of list) if (e.isIntersecting) { io.unobserve(e.target); e.target.classList.add('is-goruldu'); } }, { threshold: 0.6 });
-  document.querySelectorAll('.kc, .kapanis__yildiz').forEach(el => io.observe(el));
-}
-
 /* ---- the measure: counted here, in this browser, each time the footer comes into view */
 for (const box of document.querySelectorAll('[data-olcu]')) {
   const put = (k, v) => { const el = box.querySelector(`[data-olcu-${k}]`); if (el) el.textContent = String(v); };
